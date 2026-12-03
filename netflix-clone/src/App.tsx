@@ -1,26 +1,26 @@
-import Faq from "./components/Faq";
-import Footer from "./components/Footer";
-import Hero from "./components/Hero";
-import Navbar from "./components/Navbar";
-import Overview from "./components/Overview";
-import Trending from "./components/Trending";
+import Faq from "./components/Sections/Faq";
+import Footer from "./components/Sections/Footer";
+import Hero from "./components/Sections/Hero";
+import Navbar from "./components/Sections/Navbar";
+import NewTrending from "./components/Trending/NewTrending";
+import Overview from "./components/Sections/Overview";
 import "./index.css";
 
 const App = () => {
   return (
     <div className="relative min-h-screen w-full bg-black">
-      <div className="main-container ">
-        <Navbar />
-        <Hero />
-        <div className="curve-container relative h-[150px] overflow-hidden">
-          <div className="netflix-curve"></div>
-        </div>
-        <Trending />
-        <Overview />
-        <Faq />
-        <Footer />
-      </div>
+    <Navbar />
+    <Hero />
+  
+    <div className="curve-container">
+      <div className="netflix-curve" />
     </div>
+  
+    <NewTrending/>
+    <Overview />
+    <Faq />
+    <Footer />
+  </div>
   );
 };
 

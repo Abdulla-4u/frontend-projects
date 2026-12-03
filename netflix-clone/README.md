@@ -1,69 +1,93 @@
-# React + TypeScript + Vite
+# Netflix Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Netflix-inspired streaming platform UI built with React, TypeScript, and Tailwind CSS. This project recreates the visual experience of Netflix with a focus on clean layouts, responsive design, and interactive UI components.
 
-Currently, two official plugins are available:
+## Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Netflix Clone Preview](./public/images/preview.png)
 
-## Expanding the ESLint configuration
+**Live Demo:** [View Live Demo](YOUR_DEPLOYED_URL)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Netflix-Inspired UI** — A streaming platform interface inspired by Netflix's design.
+- **Responsive Layout** — Optimized for mobile, tablet, and desktop screens.
+- **Custom Movie Slider** — Interactive movie carousel powered by Swiper.js.
+- **Dynamic Slider Navigation** — Custom arrows that automatically hide at the beginning and end of the slider.
+- **Movie Rankings** — Numbered rankings displayed over movie posters.
+- **Interactive FAQ** — Expandable accordion with smooth transitions and animated icons.
+- **Reusable Components** — Modular component structure for easier maintenance.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Technology | Purpose |
+|---|---|
+| React | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling and responsive layouts |
+| Swiper.js | Interactive movie carousel |
+| React Icons | Interface icons |
+| @szhsin/react-accordion | FAQ accordion |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_REPOSITORY_URL
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+**2. Navigate to the project directory**
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+cd YOUR_PROJECT_DIRECTORY
 ```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+
+## Design & Implementation
+
+The project focuses on recreating the visual language of Netflix while maintaining a clean and maintainable codebase.
+
+- Consistent spacing and container widths across sections.
+- Responsive typography and layouts using Tailwind CSS.
+- Reusable components with clearly separated responsibilities.
+- Smooth transitions and interactive elements.
+- Custom carousel navigation and responsive slide configurations.
+
+## About Me
+
+Hi, I'm **Abdullah**, a web developer passionate about building modern, responsive, and user-friendly web applications.
+
+I enjoy working with the MERN stack and exploring modern frontend technologies to create clean interfaces and meaningful web experiences.
+
+I'm continuously learning, building projects, and improving my development skills.
+
+- **GitHub:** [@Abdulla-4u](https://github.com/Abdulla-4u)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/md-abdullah-mollah-94094939b)
+
+---
+
+**Disclaimer:** This project is created for educational and portfolio purposes. It is not affiliated with, endorsed by, or officially connected to Netflix, Inc.
+
+**Built by Abdullah.**
