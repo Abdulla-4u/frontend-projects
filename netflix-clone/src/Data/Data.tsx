@@ -1,13 +1,13 @@
-import image1 from "../assets/images/bollywood.webp";
-import image2 from "../assets/images/Saiyaara.webp";
-import image3 from "../assets/images/wednesday.webp";
-import image4 from "../assets/images/28yearslater.webp";
-import image5 from "../assets/images/kapilShow.webp";
-import image6 from "../assets/images/inspector.webp";
-import image7 from "../assets/images/squidgame.webp";
-import image8 from "../assets/images/Billionair.webp";
-import image9 from "../assets/images/Narsimha.webp";
-import { DownloadSvg, KidsSvg, TVSvg, WatchSvg } from "../assets/icons/Icons";
+import image1 from "/images/movies/bollywood.webp";
+import image2 from "/images/movies/Saiyaara.webp";
+import image3 from "/images/movies/wednesday.webp";
+import image4 from "/images/movies/28yearslater.webp";
+import image5 from "/images/movies/kapilShow.webp";
+import image6 from "/images/movies/inspector.webp";
+import image7 from "/images/movies/squidgame.webp";
+import image8 from "/images/movies/Billionair.webp";
+import image9 from "/images/movies/Narsimha.webp";
+import { DownloadSvg, KidsSvg, TVSvg, WatchSvg } from "../constant/icons";
 
 export const trendingSliderData = [
   { image: image1, rank: 1 },
@@ -82,4 +82,22 @@ export const AccordionData = [
     Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of content kids can watch and block specific titles you don’t want kids to see.`
   }
 
+];
+
+export const footerLinks = [
+  "FAQ",
+  "Help Center",
+  "Account",
+  "Media Center",
+  "Investor Relations",
+  "Jobs",
+  "Ways to Watch",
+  "Terms of Use",
+  "Privacy",
+  "Cookie Preferences",
+  "Corporate Information",
+  "Contact Us",
+  "Speed Test",
+  "Legal Notices",
+  "Only on Netflix",
 ];
