@@ -1,0 +1,124 @@
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource/bebas-neue";
+@import "tailwindcss";
+
+/* ========================================
+   DESIGN TOKENS
+======================================== */
+
+@theme {
+  /* Fonts */
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Bebas Neue", sans-serif;
+
+  /* Brand */
+  --color-brand: #e50914;
+  --color-brand-hover: #c40812;
+
+  /* Backgrounds */
+  --color-background: #09090b;
+  --color-surface: #111114;
+  --color-surface-elevated: #19191f;
+
+  /* Text */
+  --color-foreground: #f5f5f5;
+  --color-muted: #a1a1aa;
+  --color-subtle: #71717a;
+
+  /* Borders */
+  --color-border: #27272a;
+
+  /* Animations */
+  --animate-shimmer: shimmer 1.8s infinite;
+
+  @keyframes shimmer {
+    100% {
+      transform: translateX(100%);
+    }
+  }
+}
+
+/* ========================================
+   BASE STYLES
+======================================== */
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+    background-color: var(--color-background);
+  }
+  
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  ::selection {
+    background-color: var(--color-brand);
+    color: white;
+  }
+}
+
+/* ========================================
+   REUSABLE LAYOUT UTILITIES
+======================================== */
+
+@utility page-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+
+  @media (width >= 640px) {
+    padding-inline: 1.5rem;
+  }
+
+  @media (width >= 1024px) {
+    padding-inline: 2.5rem;
+  }
+}
+
+@utility section-spacing {
+  padding-block: 3rem;
+
+  @media (width >= 768px) {
+    padding-block: 4rem;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
