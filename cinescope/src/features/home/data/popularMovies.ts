@@ -1,0 +1,17 @@
+export const popularMovies = [
+  { imdbID: "tt1877830", title: "The Batman" },
+  { imdbID: "tt15239678", title: "Dune: Part Two" },
+  { imdbID: "tt0816692", title: "Interstellar" },
+  { imdbID: "tt1856101", title: "Blade Runner 2049" },
+  { imdbID: "tt0499549", title: "Avatar" },
+  { imdbID: "tt0468569", title: "The Dark Knight" },
+  { imdbID: "tt1375666", title: "Inception" },
+  { imdbID: "tt1160419", title: "Dune" },
+  { imdbID: "tt0133093", title: "The Matrix" },
+  { imdbID: "tt0111161", title: "The Shawshank Redemption" },
+  { imdbID: "tt0137523", title: "Fight Club" },
+  { imdbID: "tt0109830", title: "Forrest Gump" },
+  { imdbID: "tt0110912", title: "Pulp Fiction" },
+  { imdbID: "tt0120737", title: "The Lord of the Rings: The Fellowship of the Ring" },
+  { imdbID: "tt0245429", title: "Spirited Away" },
+];
