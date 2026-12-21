@@ -1,0 +1,82 @@
+@import "@fontsource-variable/geist";
+@import "tailwindcss";
+
+@theme {
+  --color-background: #09090b;
+  --color-surface: #111113;
+  --color-elevated: #18181b;
+
+  --color-foreground: #fafafa;
+  --color-muted: #a1a1aa;
+
+  --color-primary: #ffffff;
+
+  /* Typography */
+  --font-heading: "Geist Variable", sans-serif;
+  --font-body: "Geist Variable", sans-serif;
+}
+
+:root {
+  font-family: var(--font-body);
+  color: var(--color-foreground);
+  background: var(--color-background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+/* Hide scrollbar  */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes top-loading {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+.animate-top-loading {
+  animation: top-loading 1.2s ease-in-out infinite;
+}
+
+/*Hide search suggestions scrollbar  */
+.search-suggestions-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.search-suggestions-scrollbar::-webkit-scrollbar {
+  display: none;
+}
