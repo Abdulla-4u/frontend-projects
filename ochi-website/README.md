@@ -115,12 +115,14 @@ I enjoy turning ideas and designs into functional products while continuously le
 
 I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/md-abdullah-mollah-94094939b/](https://www.linkedin.com/in/md-abdullah-mollah-94094939b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="Connect on LinkedIn" />   \</a>   \<a href="[https://github.com/Abdulla-4u](https://github.com/Abdulla-4u)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Follow on GitHub" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-abdullah-mollah-94094939b/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdulla-4u)
 
-\<p align="center">   Built with care by \<strong>Abdullah\</strong> ❤️ \</p>
+---
 
-\<p align="center">
-&#x20; \<a href="YOUR_LIVE_DEMO_URL">Live Demo\</a> ·
-&#x20; \<a href="[https://github.com/Abdulla-4u?tab=repositories](https://github.com/Abdulla-4u?tab=repositories)">Repository\</a>
-\</p>
+<p align="center">
+  Built with care by **Abdullah** ❤️
+</p>
+
+**[Live Demo](YOUR_LIVE_DEMO_URL)** · **[Repository](https://github.com/Abdulla-4u?tab=repositories)**
 
