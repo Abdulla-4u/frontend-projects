@@ -20,12 +20,6 @@ A modern, interactive recreation of the award-winning [Ochi Design](https://ochi
   </a>
 </p>
 
-\<p align="center">
-&#x20; \<a href="YOUR_LIVE_DEMO_URL">
-&#x20; \<strong>Explore Live Demo →\</strong>
-&#x20; \</a>
-\</p>
-
 > Click the preview image to visit the live website.
 
 ## Overview
