@@ -7,9 +7,8 @@ import PlayingEyes from "./components/PlayingEyes";
 import Review from "./components/Review";
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
-import Footer from "./components/footer";
+import Footer from "./components/Footer";
 import Features from "./components/Features";
-
 
 
 const App = () => {
