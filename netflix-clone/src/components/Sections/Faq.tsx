@@ -2,7 +2,6 @@ import { Accordion } from "@szhsin/react-accordion";
 import AccordionItem from "../Accordion/AccordionItem";
 import { AccordionData } from "../../data/data";
 
-
 export default function Faq() {
   return (
     <section className="w-full border-t border-white/10 bg-black px-4 pt-8 pb-16 sm:px-6 sm:pt-10 sm:pb-20 lg:px-8">

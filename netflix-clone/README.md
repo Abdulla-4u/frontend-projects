@@ -4,9 +4,23 @@ A responsive Netflix-inspired streaming platform UI built with React, TypeScript
 
 ## Preview
 
-![Netflix Clone Preview](./public/images/preview.png)
+<p align="center">
+  <a href="https://netflix-web-ui.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="./public/images/preview.png"
+      alt="Netflix Clone Preview"
+      width="100%"
+    />
+  </a>
+</p>
 
-**Live Demo:** [View Live Demo](YOUR_DEPLOYED_URL)
+<p align="center">
+  <a href="https://netflix-web-ui.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <strong>View Live Demo →</strong>
+  </a>
+</p>
+
+> Click the preview image to visit the live Netflix Clone.
 
 ## Features
 
@@ -40,30 +54,29 @@ A responsive Netflix-inspired streaming platform UI built with React, TypeScript
 
 **1. Clone the repository**
 
-```bash
-git clone YOUR_REPOSITORY_URL
+```bash id="v2z1x4"
+git clone https://github.com/Abdulla-4u/frontend-projects.git
 ```
 
 **2. Navigate to the project directory**
 
-```bash
-cd YOUR_PROJECT_DIRECTORY
+```bash id="k5p8q2"
+cd frontend-projects/netflix-clone
 ```
 
 **3. Install dependencies**
 
-```bash
+```bash id="m9r3w7"
 npm install
 ```
 
 **4. Start the development server**
 
-```bash
+```bash id="t4c6n1"
 npm run dev
 ```
 
 Open the local URL provided by Vite in your browser.
-
 
 ## Design & Implementation
 
@@ -83,11 +96,16 @@ I enjoy working with the MERN stack and exploring modern frontend technologies t
 
 I'm continuously learning, building projects, and improving my development skills.
 
-- **GitHub:** [@Abdulla-4u](https://github.com/Abdulla-4u)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/md-abdullah-mollah-94094939b)
+- **GitHub:** <a href="https://github.com/Abdulla-4u" target="_blank" rel="noopener noreferrer">@Abdulla-4u</a>
+- **LinkedIn:** <a href="https://www.linkedin.com/in/md-abdullah-mollah-94094939b" target="_blank" rel="noopener noreferrer">Connect with me</a>
 
 ---
 
 **Disclaimer:** This project is created for educational and portfolio purposes. It is not affiliated with, endorsed by, or officially connected to Netflix, Inc.
 
 **Built by Abdullah.**
+
+<p align="center">
+  <a href="https://netflix-web-ui.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a> ·
+  <a href="https://github.com/Abdulla-4u/frontend-projects" target="_blank" rel="noopener noreferrer">Repository</a>
+</p>

@@ -1,11 +1,11 @@
 # Ochi Design — Creative Agency Website Recreation
 
-A modern, interactive recreation of the award-winning [Ochi Design](https://ochi.design/) website, built with React, JavaScript, and Tailwind CSS. This project focuses on translating a distinctive agency website into a responsive frontend experience with smooth animations, refined typography, and engaging interactions.
+A modern, interactive recreation of the award-winning <a href="[https://ochi.design/](https://ochi.design/)" target="\_blank" rel="noopener noreferrer">Ochi Design</a> website, built with React, JavaScript, and Tailwind CSS. This project focuses on translating a distinctive agency website into a responsive frontend experience with smooth animations, refined typography, and engaging interactions.
 
 ## Live Preview
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL" target="_blank">
+  <a href="https://ochi-creative.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img
       src="./public/images/ochi-preview.png"
       alt="Ochi Design — Creative Agency Website Preview"
@@ -15,7 +15,7 @@ A modern, interactive recreation of the award-winning [Ochi Design](https://ochi
 </p>
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL">
+  <a href="https://ochi-creative.vercel.app/" target="_blank" rel="noopener noreferrer">
     <strong>Explore Live Demo →</strong>
   </a>
 </p>
@@ -62,13 +62,13 @@ Follow these steps to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Abdulla-4u/frontend-projects.git
 ```
 
 ### 2. Navigate to the project
 
 ```bash
-cd ochi-webiste
+cd frontend-projects/ochi-website
 ```
 
 ### 3. Install dependencies
@@ -89,7 +89,7 @@ Open the local URL provided by Vite to explore the application.
 
 The original website that inspired this recreation:
 
-[Ochi Design — Official Website](https://ochi.design/)
+<a href="[https://ochi.design/](https://ochi.design/)" target="\_blank" rel="noopener noreferrer">Ochi Design — Official Website</a>
 
 This project was independently developed as a frontend practice and portfolio showcase.
 
@@ -109,14 +109,11 @@ I enjoy turning ideas and designs into functional products while continuously le
 
 I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-abdullah-mollah-94094939b/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdulla-4u)
-
----
-
 <p align="center">
-  Built with care by **Abdullah** ❤️
+  <a href="https://www.linkedin.com/in/md-abdullah-mollah-94094939b/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/Abdulla-4u" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  </a>
 </p>
-
-**[Live Demo](YOUR_LIVE_DEMO_URL)** · **[Repository](https://github.com/Abdulla-4u?tab=repositories)**
-

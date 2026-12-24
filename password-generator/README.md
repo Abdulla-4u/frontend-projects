@@ -4,11 +4,26 @@ A modern, privacy-focused password generator built with React and TypeScript. Se
 
 ## Preview
 
-![Securely Password Generator Preview](./public/images/securely-preview.png)
+<p align="center">
+  <a href="https://password-kit.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="./public/images/securely-preview.png"
+      alt="Securely Password Generator Preview"
+      width="100%"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://password-kit.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <strong>Explore Live Demo →</strong>
+  </a>
+</p>
 
 ## 🔗 Links
 
-- **Live Demo:** [View Website](YOUR_VERCEL_DEPLOYMENT_URL)
+- **Live Demo:** <a href="https://password-kit.vercel.app/" target="_blank" rel="noopener noreferrer">View Website</a>
+- **Repository:** <a href="https://github.com/Abdulla-4u/frontend-projects" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
 
 ## ✨ Features
 
@@ -48,13 +63,13 @@ Follow these steps to run the project locally.
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Abdulla-4u/frontend-projects.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd password-generator
+   cd frontend-projects/password-generator
    ```
 
 3. Install dependencies:
@@ -92,12 +107,29 @@ Securely is built as a Progressive Web App, providing an installable and offline
 
 ## 👨‍💻 About Me
 
-Hey, I'm Abdullah! I'm a web developer who enjoys building websites and web apps, experimenting with new technologies, and bringing ideas to life through code. I like working on the UI, making things responsive, and figuring out how to make applications work better.
+Hey, I'm **Abdullah**! I'm a web developer who enjoys building websites and web apps, experimenting with new technologies, and bringing ideas to life through code. I like working on the UI, making things responsive, and figuring out how to make applications work better.
 
 I'm always learning, building projects, and trying to get better with every project I work on.
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-abdullah-mollah-94094939b/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/Abdulla-4u" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  </a>
+</p>
+
 ---
 
-Built with ❤️ and a lot of coding.
+<p align="center">
+  Built with ❤️ and a lot of coding.
+  <br />
+  — Abdullah
+</p>
 
-— Abdullah
+<p align="center">
+  <a href="https://password-kit.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Abdulla-4u/frontend-projects" target="_blank" rel="noopener noreferrer">Repository</a>
+</p>

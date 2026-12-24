@@ -5,7 +5,7 @@ A modern, responsive game discovery platform built with React, TypeScript, and t
 ## Live Preview
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL" target="_blank">
+  <a href="https://gameverse-games.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img
       src="./public/gameverse-preview.png"
       alt="GameVerse — Game Discovery Platform Preview"
@@ -15,7 +15,7 @@ A modern, responsive game discovery platform built with React, TypeScript, and t
 </p>
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL">
+  <a href="https://gameverse-games.vercel.app/" target="_blank" rel="noopener noreferrer">
     <strong>Explore Live Demo →</strong>
   </a>
 </p>
@@ -67,13 +67,13 @@ Follow these steps to run GameVerse locally.
 **1. Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Abdulla-4u/frontend-projects.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd gameverse-webapp
+cd frontend-projects/gameverse-webapp
 ```
 
 **3. Install dependencies**
@@ -91,7 +91,7 @@ VITE_RAWG_API_KEY=your_rawg_api_key
 VITE_RAWG_BASE_URL=https://api.rawg.io/api
 ```
 
-Get your API key from [RAWG API](https://rawg.io/apidocs).
+Get your API key from <a href="https://rawg.io/apidocs" target="_blank" rel="noopener noreferrer">RAWG API</a>.
 
 **5. Start the development server**
 
@@ -109,7 +109,7 @@ npm run build
 
 ## API Reference
 
-GameVerse uses the [RAWG Video Games Database API](https://rawg.io/apidocs) to retrieve game information, ratings, screenshots, genres, platforms, and release data.
+GameVerse uses the <a href="https://rawg.io/apidocs" target="_blank" rel="noopener noreferrer">RAWG Video Games Database API</a> to retrieve game information, ratings, screenshots, genres, platforms, and release data.
 
 An API key is required to access the API.
 
@@ -129,11 +129,16 @@ Some of the key implementation decisions behind GameVerse:
 
 I'm **Abdullah**, a web developer focused on building modern, responsive, and user-friendly web applications. I enjoy working with React, TypeScript, and the MERN stack, turning ideas and designs into functional web experiences.
 
-- **GitHub:** [Abdulla-4u](https://github.com/Abdulla-4u)
-- **LinkedIn:** [MD Abdullah Mollah](https://www.linkedin.com/in/md-abdullah-mollah-94094939b/)
+- **GitHub:** <a href="https://github.com/Abdulla-4u" target="_blank" rel="noopener noreferrer">Abdulla-4u</a>
+- **LinkedIn:** <a href="https://www.linkedin.com/in/md-abdullah-mollah-94094939b/" target="_blank" rel="noopener noreferrer">MD Abdullah Mollah</a>
 
 ---
 
 <p align="center">
   Built with React, TypeScript, and a passion for gaming.
+</p>
+
+<p align="center">
+  <a href="https://gameverse-games.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a> ·
+  <a href="https://github.com/Abdulla-4u/frontend-projects" target="_blank" rel="noopener noreferrer">Repository</a>
 </p>

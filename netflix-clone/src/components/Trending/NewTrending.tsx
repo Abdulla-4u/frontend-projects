@@ -7,7 +7,6 @@ const NewTrending = () => {
         <h2 className="mb-5 font-netflix text-xl font-bold text-white sm:mb-6 sm:text-2xl">
           Trending Now
         </h2>
-
         <TrendingSlider />
       </div>
     </section>

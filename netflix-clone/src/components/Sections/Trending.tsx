@@ -5,7 +5,7 @@ import "slick-carousel/slick/slick-theme.css";
 import { MdArrowForwardIos, MdOutlineArrowBackIos } from "react-icons/md";
 import { trendingSliderData } from "../../data/data";
 
-// Custom arrow components 
+// Custom arrow components
 const NextArrow = ({ onClick }: { onClick?: () => void }) => (
   <button
     onClick={onClick}
@@ -35,7 +35,7 @@ const Trending = () => {
     dots: true,
     infinite: true,
     speed: 500,
-    slidesToShow: 5, // default for XL+
+    slidesToShow: 5,
     slidesToScroll: 5,
     nextArrow: <NextArrow />,
     prevArrow: <PrevArrow />,
@@ -62,42 +62,41 @@ const Trending = () => {
         Trending Now
       </h2>
       <Slider {...settings}>
-  {trendingSliderData.map((item, index) => (
-    <div
-      key={index}
-      className="relative cursor-pointer px-3 sm:px-2 py-5 transition-transform duration-300 hover:scale-105"
-    >
-      {/* Responsive Aspect Ratio Wrapper */}
-      <div
-        className="
-          img-wrapper
-          h-44 sm:h-52 md:h-60 lg:h-72 xl:h-80
-          w-40 sm:w-full
-          max-w-[120px] sm:max-w-[150px] md:max-w-[180px] lg:max-w-[200px] xl:max-w-[220px]
-          bg-white/30 rounded-lg overflow-hidden mx-auto
-        "
-      >
-        <img
-          src={item.image}
-          alt={`Trending ${item.rank}`}
-          className="h-full w-full object-cover"
-        />
-      </div>
+        {trendingSliderData.map((item, index) => (
+          <div
+            key={index}
+            className="relative cursor-pointer px-3 sm:px-2 py-5 transition-transform duration-300 hover:scale-105"
+          >
+            {/* Responsive Aspect Ratio Wrapper */}
+            <div
+              className="
+                img-wrapper
+                h-44 sm:h-52 md:h-60 lg:h-72 xl:h-80
+                w-40 sm:w-full
+                max-w-[120px] sm:max-w-[150px] md:max-w-[180px] lg:max-w-[200px] xl:max-w-[220px]
+                bg-white/30 rounded-lg overflow-hidden mx-auto
+              "
+            >
+              <img
+                src={item.image}
+                alt={`Trending ${item.rank}`}
+                className="h-full w-full object-cover"
+              />
+            </div>
 
-      {/* Rank Number */}
-      <span
-        className="
-          absolute sm:bottom-4 bottom-6 sm:-left-0 left-2 font-extrabold
-          text-5xl sm:text-6xl md:text-7xl lg:text-8xl
-          text-black stroke-white leading-none
-        "
-      >
-        {item.rank}
-      </span>
-    </div>
-  ))}
-</Slider>
-
+            {/* Rank Number */}
+            <span
+              className="
+                absolute sm:bottom-4 bottom-6 sm:-left-0 left-2 font-extrabold
+                text-5xl sm:text-6xl md:text-7xl lg:text-8xl
+                text-black stroke-white leading-none
+               "
+            >
+              {item.rank}
+            </span>
+          </div>
+        ))}
+      </Slider>
     </section>
   );
 };

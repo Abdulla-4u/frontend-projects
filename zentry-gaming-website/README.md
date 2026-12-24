@@ -1,15 +1,29 @@
 # Zentry — Gaming Website
 
-An immersive, modern gaming website inspired by [Zentry](https://zentry.com/), built with React and GSAP. This project explores creative UI development through dynamic layouts, interactive elements, smooth animations, and visually engaging experiences.
+An immersive, modern gaming website inspired by <a href="https://zentry.com/" target="_blank" rel="noopener noreferrer">Zentry</a>, built with React and GSAP. This project explores creative UI development through dynamic layouts, interactive elements, smooth animations, and visually engaging experiences.
 
 ## Preview
 
-![Zentry Website Preview](./public/images/zentry-preview.png)
+<p align="center">
+  <a href="https://zentry-play.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="./public/images/zentry-preview.png"
+      alt="Zentry Gaming Website Preview"
+      width="100%"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://zentry-play.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <strong>Explore Live Demo →</strong>
+  </a>
+</p>
 
 ## 🔗 Links
 
-- **Live Demo:** [View Website](YOUR_VERCEL_DEPLOYMENT_URL)
-- **Original Website:** [Zentry](https://zentry.com/)
+- **Live Demo:** <a href="https://zentry-play.vercel.app/" target="_blank" rel="noopener noreferrer">View Website</a>
+- **Repository:** <a href="https://github.com/Abdulla-4u/frontend-projects" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
 
 ## ✨ Features
 
@@ -45,13 +59,13 @@ Follow these steps to run the project locally.
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Abdulla-4u/frontend-projects.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd zentry-gaming-website
+   cd frontend-projects/zentry-gaming-website
    ```
 
 3. Install dependencies:
@@ -74,10 +88,35 @@ This project was developed to strengthen my frontend development skills through 
 
 The goal was to recreate the visual experience and interactive feel of Zentry while focusing on clean component architecture, animation details, and responsive user experiences.
 
+## 👨‍💻 About Me
+
+Hey, I'm **Abdullah** — a web developer passionate about building modern, responsive, and user-friendly web experiences.
+
+I enjoy turning ideas and designs into functional products while continuously learning and improving my development skills.
+
+I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-abdullah-mollah-94094939b/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/Abdulla-4u" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  </a>
+</p>
+
 ---
 
 **An independent frontend project inspired by Zentry. All original branding, assets, and design concepts belong to their respective owners.**
 
-Built with creativity and attention to detail.
+<p align="center">
+  Built with creativity and attention to detail.
+  <br />
+  — Abdullah
+</p>
 
-— Abdullah
+<p align="center">
+  <a href="https://zentry-play.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Abdulla-4u/frontend-projects" target="_blank" rel="noopener noreferrer">Repository</a>
+</p>

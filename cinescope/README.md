@@ -5,7 +5,7 @@ A modern, cinematic movie discovery experience built with React, TypeScript, and
 ## Live Preview
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL" target="_blank">
+  <a href="https://cinescope-hub.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img
       src="./public/images/cinescope-preview.png"
       alt="CineScope — Movie Discovery App Preview"
@@ -15,13 +15,12 @@ A modern, cinematic movie discovery experience built with React, TypeScript, and
 </p>
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL">
+  <a href="https://cinescope-hub.vercel.app/" target="_blank" rel="noopener noreferrer">
     <strong>Explore Live Demo →</strong>
   </a>
 </p>
 
 > Click the preview image to visit CineScope.
-
 ## Overview
 
 CineScope is a frontend movie discovery application designed around a premium dark interface and a smooth browsing experience. It brings movie search, filtering, detailed movie information, and personal favorites together in one place.
@@ -71,13 +70,13 @@ Follow these steps to run CineScope locally.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Abdulla-4u/frontend-projects.git
 ```
 
 ### 2. Navigate to the project
 
 ```bash
-cd cinescope
+cd frontend-projects/cinescope
 ```
 
 ### 3. Install dependencies
@@ -95,7 +94,7 @@ VITE_OMDB_API_KEY=your_omdb_api_key
 VITE_OMDB_BASE_URL=https://www.omdbapi.com/
 ```
 
-You can obtain an API key from [OMDb API](https://www.omdbapi.com/apikey.aspx).
+You can obtain an API key from \<a href="[https://www.omdbapi.com/apikey.aspx](https://www.omdbapi.com/apikey.aspx)" target="\_blank" rel="noopener noreferrer">OMDb API\</a>.
 
 ### 5. Start the development server
 
@@ -122,10 +121,6 @@ Open the local URL provided by Vite to explore the application.
 
 ---
 
----
-
----
-
 ## About Me
 
 Hey, I'm **Abdullah** — a web developer passionate about building modern, responsive, and user-friendly web experiences.
@@ -135,10 +130,10 @@ I enjoy turning ideas and designs into functional products while continuously le
 I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/md-abdullah-mollah-94094939b/">
+  <a href="https://www.linkedin.com/in/md-abdullah-mollah-94094939b/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="https://github.com/Abdulla-4u">
+  <a href="https://github.com/Abdulla-4u" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
 </p>
@@ -148,6 +143,6 @@ I'm always open to connecting with developers, collaborating on interesting proj
 </p>
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL">Live Demo</a> ·
-  <a href="https://github.com/Abdulla-4u?tab=repositories">Repository</a>
+  <a href="https://cinescope-hub.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a> ·
+  <a href="https://github.com/Abdulla-4u/frontend-projects" target="_blank" rel="noopener noreferrer">Repository</a>
 </p>
